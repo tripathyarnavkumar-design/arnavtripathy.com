@@ -19,8 +19,10 @@ content:
     - title
     - order
     - categories
-    sort: order
-    order: asc
+    sort: [order, title]
+    default:
+      sort: order
+      order: asc
   fields:
   - name: title
     label: Project title
@@ -37,15 +39,15 @@ content:
     options:
       multiple: true
       values:
-      - name: uiux
+      - value: uiux
         label: UI/UX
-      - name: data
+      - value: data
         label: Data Visualization
-      - name: logo
+      - value: logo
         label: Logo Design
-      - name: pub
+      - value: pub
         label: Publication Design
-      - name: event
+      - value: event
         label: Event Branding
   - name: description
     label: Short description
@@ -75,23 +77,23 @@ content:
     description: Which part of the image stays in view when the frame crops it.
     options:
       values:
-      - name: ''
+      - value: ''
         label: Centre (default)
-      - name: top
+      - value: top
         label: Top
-      - name: bottom
+      - value: bottom
         label: Bottom
-      - name: left
+      - value: left
         label: Left
-      - name: right
+      - value: right
         label: Right
-      - name: top left
+      - value: top left
         label: Top left
-      - name: top right
+      - value: top right
         label: Top right
-      - name: bottom left
+      - value: bottom left
         label: Bottom left
-      - name: bottom right
+      - value: bottom right
         label: Bottom right
   - name: thumbnail_zoom
     label: Zoom
@@ -99,17 +101,17 @@ content:
     description: Enlarges the image inside its frame, cropping in towards the focus point.
     options:
       values:
-      - name: 100%
+      - value: 100%
         label: 100% (none)
-      - name: 110%
+      - value: 110%
         label: 110%
-      - name: 125%
+      - value: 125%
         label: 125%
-      - name: 150%
+      - value: 150%
         label: 150%
-      - name: 175%
+      - value: 175%
         label: 175%
-      - name: 200%
+      - value: 200%
         label: 200%
   - name: sections
     label: Text sections
@@ -154,23 +156,23 @@ content:
       description: Only matters with Zoom above 100%, or when this image becomes the Design page card.
       options:
         values:
-        - name: ''
+        - value: ''
           label: Centre (default)
-        - name: top
+        - value: top
           label: Top
-        - name: bottom
+        - value: bottom
           label: Bottom
-        - name: left
+        - value: left
           label: Left
-        - name: right
+        - value: right
           label: Right
-        - name: top left
+        - value: top left
           label: Top left
-        - name: top right
+        - value: top right
           label: Top right
-        - name: bottom left
+        - value: bottom left
           label: Bottom left
-        - name: bottom right
+        - value: bottom right
           label: Bottom right
     - name: zoom
       label: Zoom
@@ -178,17 +180,17 @@ content:
       description: Enlarges the image inside its frame, cropping in towards the focus point.
       options:
         values:
-        - name: 100%
+        - value: 100%
           label: 100% (none)
-        - name: 110%
+        - value: 110%
           label: 110%
-        - name: 125%
+        - value: 125%
           label: 125%
-        - name: 150%
+        - value: 150%
           label: 150%
-        - name: 175%
+        - value: 175%
           label: 175%
-        - name: 200%
+        - value: 200%
           label: 200%
     - name: caption
       label: Caption
@@ -519,23 +521,23 @@ content:
       description: Only matters with Zoom above 100%.
       options:
         values:
-        - name: ''
+        - value: ''
           label: Centre (default)
-        - name: top
+        - value: top
           label: Top
-        - name: bottom
+        - value: bottom
           label: Bottom
-        - name: left
+        - value: left
           label: Left
-        - name: right
+        - value: right
           label: Right
-        - name: top left
+        - value: top left
           label: Top left
-        - name: top right
+        - value: top right
           label: Top right
-        - name: bottom left
+        - value: bottom left
           label: Bottom left
-        - name: bottom right
+        - value: bottom right
           label: Bottom right
     - name: zoom
       label: Zoom
@@ -543,17 +545,17 @@ content:
       description: Enlarges the image inside its frame, cropping in towards the focus point.
       options:
         values:
-        - name: 100%
+        - value: 100%
           label: 100% (none)
-        - name: 110%
+        - value: 110%
           label: 110%
-        - name: 125%
+        - value: 125%
           label: 125%
-        - name: 150%
+        - value: 150%
           label: 150%
-        - name: 175%
+        - value: 175%
           label: 175%
-        - name: 200%
+        - value: 200%
           label: 200%
     - name: hidden
       label: Hide on the website
@@ -597,23 +599,23 @@ content:
       description: Which part of the image stays in view when the frame crops it.
       options:
         values:
-        - name: ''
+        - value: ''
           label: Top (default)
-        - name: top
+        - value: top
           label: Top
-        - name: bottom
+        - value: bottom
           label: Bottom
-        - name: left
+        - value: left
           label: Left
-        - name: right
+        - value: right
           label: Right
-        - name: top left
+        - value: top left
           label: Top left
-        - name: top right
+        - value: top right
           label: Top right
-        - name: bottom left
+        - value: bottom left
           label: Bottom left
-        - name: bottom right
+        - value: bottom right
           label: Bottom right
     - name: thumbnail_zoom
       label: Zoom
@@ -621,17 +623,17 @@ content:
       description: Enlarges the image inside its frame, cropping in towards the focus point.
       options:
         values:
-        - name: 100%
+        - value: 100%
           label: 100% (none)
-        - name: 110%
+        - value: 110%
           label: 110%
-        - name: 125%
+        - value: 125%
           label: 125%
-        - name: 150%
+        - value: 150%
           label: 150%
-        - name: 175%
+        - value: 175%
           label: 175%
-        - name: 200%
+        - value: 200%
           label: 200%
     - name: hidden
       label: Hide on the website
@@ -664,23 +666,23 @@ content:
       description: Which part of the image stays in view when the frame crops it.
       options:
         values:
-        - name: ''
+        - value: ''
           label: Top (default)
-        - name: top
+        - value: top
           label: Top
-        - name: bottom
+        - value: bottom
           label: Bottom
-        - name: left
+        - value: left
           label: Left
-        - name: right
+        - value: right
           label: Right
-        - name: top left
+        - value: top left
           label: Top left
-        - name: top right
+        - value: top right
           label: Top right
-        - name: bottom left
+        - value: bottom left
           label: Bottom left
-        - name: bottom right
+        - value: bottom right
           label: Bottom right
     - name: thumbnail_zoom
       label: Zoom
@@ -688,17 +690,17 @@ content:
       description: Enlarges the image inside its frame, cropping in towards the focus point.
       options:
         values:
-        - name: 100%
+        - value: 100%
           label: 100% (none)
-        - name: 110%
+        - value: 110%
           label: 110%
-        - name: 125%
+        - value: 125%
           label: 125%
-        - name: 150%
+        - value: 150%
           label: 150%
-        - name: 175%
+        - value: 175%
           label: 175%
-        - name: 200%
+        - value: 200%
           label: 200%
     - name: hidden
       label: Hide on the website
@@ -731,23 +733,23 @@ content:
       description: Which part of the image stays in view when the frame crops it.
       options:
         values:
-        - name: ''
+        - value: ''
           label: Top (default)
-        - name: top
+        - value: top
           label: Top
-        - name: bottom
+        - value: bottom
           label: Bottom
-        - name: left
+        - value: left
           label: Left
-        - name: right
+        - value: right
           label: Right
-        - name: top left
+        - value: top left
           label: Top left
-        - name: top right
+        - value: top right
           label: Top right
-        - name: bottom left
+        - value: bottom left
           label: Bottom left
-        - name: bottom right
+        - value: bottom right
           label: Bottom right
     - name: thumbnail_zoom
       label: Zoom
@@ -755,17 +757,17 @@ content:
       description: Enlarges the image inside its frame, cropping in towards the focus point.
       options:
         values:
-        - name: 100%
+        - value: 100%
           label: 100% (none)
-        - name: 110%
+        - value: 110%
           label: 110%
-        - name: 125%
+        - value: 125%
           label: 125%
-        - name: 150%
+        - value: 150%
           label: 150%
-        - name: 175%
+        - value: 175%
           label: 175%
-        - name: 200%
+        - value: 200%
           label: 200%
     - name: hidden
       label: Hide on the website
@@ -794,27 +796,27 @@ content:
     options:
       multiple: true
       values:
-      - name: comin-2021-proceedings
+      - value: comin-2021-proceedings
         label: "ComIN 2021 Proceedings"
-      - name: data-analytics-application
+      - value: data-analytics-application
         label: "Data Analytics Application"
-      - name: decorgoals
+      - value: decorgoals
         label: "DecorGoals"
-      - name: manufacturing-plant-management
+      - value: manufacturing-plant-management
         label: "Digital Twin of a Manufacturing Plant"
-      - name: electric-bus-management
+      - value: electric-bus-management
         label: "Electric Bus Management"
-      - name: iitd-ad-logo
+      - value: iitd-ad-logo
         label: "IIT Delhi–Abu Dhabi Logo"
-      - name: roaming-data-service
+      - value: roaming-data-service
         label: "Roaming Data Service"
-      - name: stylefav
+      - value: stylefav
         label: "StyleFav"
-      - name: travel-website
+      - value: travel-website
         label: "Travel Website"
-      - name: varanasi-logotype
+      - value: varanasi-logotype
         label: "Varanasi Logotype"
-      - name: fde-2024
+      - value: fde-2024
         label: "Visual Materials for FDE 2024"
 - name: site
   label: Site settings
@@ -840,17 +842,17 @@ content:
     options:
       multiple: true
       values:
-      - name: about
+      - value: about
         label: About
-      - name: teaching
+      - value: teaching
         label: Teaching
-      - name: research
+      - value: research
         label: Research
-      - name: design
+      - value: design
         label: Design
-      - name: art
+      - value: art
         label: Art & Craft
-      - name: tools
+      - value: tools
         label: Tools
   - name: profiles
     label: Profile links (home page and footer)
