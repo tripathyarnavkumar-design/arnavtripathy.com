@@ -100,7 +100,7 @@ h1, h2, h3, h4{ text-wrap:balance; }
 .mainnav ul{ list-style:none; display:flex; gap:var(--s5); margin:0; padding:0; }
 .mainnav a{
   position:relative; display:inline-flex; align-items:center; min-height:44px; font-size:1rem; font-weight:600;
-  color:var(--ink-2); text-decoration:none; transition:color var(--t-fast) ease;
+  color:var(--ink-2); text-decoration:none; white-space:nowrap; transition:color var(--t-fast) ease;
 }
 .mainnav a::after{
   content:""; position:absolute; left:0; right:0; bottom:8px; height:2px; background:var(--red);
@@ -363,6 +363,12 @@ main .section{ padding-block:clamp(var(--s6), 4vw, 56px) clamp(var(--s8), 9vw, v
 .footer-links a:hover{ color:var(--red-text); }
 
 /* ---------- Responsive ---------- */
+/* The full menu needs about 1200px on one line; below that it moves into the menu button */
+@media (max-width:1200px){
+  .mainnav{ display:none; }
+  .topbar .topbar-actions .btn{ display:none; }
+  .menu-btn{ display:inline-flex; }
+}
 @media (max-width:1080px){
   .mainnav{ display:none; }
   .topbar .topbar-actions .btn{ display:none; }

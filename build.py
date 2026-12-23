@@ -18,7 +18,7 @@ NAV = [
     {'key': 'about', 'label': 'About', 'url': '/about.html'},
     {'key': 'teaching', 'label': 'Teaching', 'url': '/teaching.html'},
     {'key': 'research', 'label': 'Research', 'url': '/research.html'},
-    {'key': 'design', 'label': 'Design', 'url': '/design.html'},
+    {'key': 'design', 'label': 'Design Projects', 'url': '/design.html'},
     {'key': 'art', 'label': 'Art & Craft', 'url': '/art.html'},
     {'key': 'tools', 'label': 'Tools', 'url': '/tools.html'},
 ]
