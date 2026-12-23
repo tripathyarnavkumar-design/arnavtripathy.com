@@ -246,7 +246,10 @@ def main():
         hidden_pages.add('art')
     if not any(tools_data.get(k) for k in ('design', 'research', 'other')):
         hidden_pages.add('tools')
-    nav = [n for n in NAV if n['key'] not in hidden_pages]
+    # Menu labels can be renamed in Pages CMS (Site settings > Menu labels); empty keeps the default
+    labels = site.get('menu_labels') or {}
+    nav = [dict(n, label=str(labels.get(n['key']) or '').strip() or n['label'])
+           for n in NAV if n['key'] not in hidden_pages]
     common = dict(site=site, asset_v=asset_v, nav=nav, base=BASE, categories=CATEGORIES,
                   year=datetime.date.today().year,
                   home=load_yaml('home.yml'), about=load_yaml('about.yml'),

@@ -834,6 +834,32 @@ content:
     label: Résumé (PDF)
     type: file
     description: Upload a new PDF here to replace the one behind the Download Résumé button.
+  - name: menu_labels
+    label: Menu labels
+    type: object
+    description: The names of the buttons in the top menu. Leave one empty to use its standard name.
+    fields:
+    - name: home
+      label: Home page
+      type: string
+    - name: about
+      label: About page
+      type: string
+    - name: teaching
+      label: Teaching page
+      type: string
+    - name: research
+      label: Research page
+      type: string
+    - name: design
+      label: Design Projects page
+      type: string
+    - name: art
+      label: Art & Craft page
+      type: string
+    - name: tools
+      label: Tools page
+      type: string
   - name: hidden_pages
     label: Hide whole pages
     type: select

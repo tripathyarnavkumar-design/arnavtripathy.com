@@ -14,3 +14,11 @@ profiles:
   - label: Instagram
     url: https://www.instagram.com/arnav_tripathy/
     hidden: false
+menu_labels:
+  home: Home
+  about: About
+  teaching: Teaching
+  research: Research
+  design: Design Projects
+  art: 'Art & Craft'
+  tools: Tools
