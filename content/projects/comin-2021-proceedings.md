@@ -1,18 +1,20 @@
 ---
 title: ComIN 2021 Proceedings
-order: 3
+order: 5
 categories:
   - pub
-description: This project involved the book design for the conference
-  proceedings of ComIN 21 (International Conference on Indian Comics), held at
-  the Department of Design, IIT Delhi.
+description: >-
+  This project involved the book design for the conference proceedings of ComIN
+  21 (International Conference on Indian Comics), held at the Department of
+  Design, IIT Delhi.
 timeline: January – March 2022
 role: Publication Designer in a team of 2
 tools: Adobe Indesign
 thumbnail: /media/comin-21-conference-proceedings.png
 sections:
   - heading: The brief
-    text: The project involved designing the publication layout, organising
+    text: >-
+      The project involved designing the publication layout, organising
       scholarly content, establishing a clear typographic hierarchy, and
       maintaining visual consistency across the conference proceedings. A
       four-column grid was adopted to provide flexibility in arranging text,
@@ -23,10 +25,12 @@ sections:
     prompt: What the proceedings needed to hold and who it was for.
     hidden: false
   - heading: My contribution
-    text: I was primarily responsible for developing the publication layout and
+    text: >-
+      I was primarily responsible for developing the publication layout and
       organising the content within the established grid system.
-    prompt: "Your part in the team of 2: for example research, wireframes, visual
-      design or prototyping."
+    prompt: >-
+      Your part in the team of 2: for example research, wireframes, visual
+      design or prototyping.
     hidden: false
   - heading: Format and specifications
     text: A5 print publication · 4-column grid · Multi-page editorial layout
