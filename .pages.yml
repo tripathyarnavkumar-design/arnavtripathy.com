@@ -790,13 +790,32 @@ content:
   - name: featured
     label: Design projects on the home page
     description: Pick up to four (only the first four are shown). The first shows largest, the second tall beside it, and the last two below.
-    type: reference
+    type: select
     options:
-      collection: projects
       multiple: true
-      search: title
-      value: "{path}"
-      label: "{title}"
+      values:
+      - name: comin-2021-proceedings
+        label: "ComIN 2021 Proceedings"
+      - name: data-analytics-application
+        label: "Data Analytics Application"
+      - name: decorgoals
+        label: "DecorGoals"
+      - name: manufacturing-plant-management
+        label: "Digital Twin of a Manufacturing Plant"
+      - name: electric-bus-management
+        label: "Electric Bus Management"
+      - name: iitd-ad-logo
+        label: "IIT Delhi–Abu Dhabi Logo"
+      - name: roaming-data-service
+        label: "Roaming Data Service"
+      - name: stylefav
+        label: "StyleFav"
+      - name: travel-website
+        label: "Travel Website"
+      - name: varanasi-logotype
+        label: "Varanasi Logotype"
+      - name: fde-2024
+        label: "Visual Materials for FDE 2024"
 - name: site
   label: Site settings
   type: file
