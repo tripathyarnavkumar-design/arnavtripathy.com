@@ -266,8 +266,15 @@ def main():
         with open(os.path.join(OUT, outfile), 'w', encoding='utf-8') as f:
             f.write(html)
 
+    # Design projects shown on the home page, picked in Pages CMS (paths or slugs)
+    by_slug = {p['slug']: p for p in projects}
+    featured = []
+    for ref in (common['home'].get('featured') or []):
+        slug = os.path.splitext(os.path.basename(str(ref).strip()))[0]
+        if slug in by_slug and by_slug[slug] not in featured:
+            featured.append(by_slug[slug])
     name = site.get('name', '')
-    render('index.html', 'index.html', section='home', page_title=name,
+    render('index.html', 'index.html', section='home', featured=featured[:4], page_title=name,
            description=f'Portfolio of {name}: typography scholar, visual and interaction designer.')
     render('about.html', 'about.html', section='about', page_title='About',
            description=f'Education, work experience and awards of {name}.')

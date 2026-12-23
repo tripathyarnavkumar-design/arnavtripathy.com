@@ -787,6 +787,17 @@ content:
   - name: about
     label: About paragraph
     type: text
+  - name: featured
+    label: Design projects on the home page
+    description: Pick up to four. The first shows largest, the second tall beside it, and the last two below.
+    type: reference
+    list:
+      max: 4
+    options:
+      collection: projects
+      search: title
+      value: "{path}"
+      label: "{title}"
 - name: site
   label: Site settings
   type: file

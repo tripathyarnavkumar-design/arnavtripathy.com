@@ -1,35 +1,39 @@
 {% extends "base.html" %}
+{% from "_macros.html" import img with context %}
 {% block title %}{{ site.name }} — {{ home.practice | join(', ') }}{% endblock %}
 {% block main %}
 <main id="main" class="home">
   <section class="wrap hero">
     <div class="hero-top">
-      {% set parts = site.name.rsplit(' ', 1) %}
-      <h1 class="hero-name"><span class="line"><span>{{ parts[0] }}</span></span><span class="line"><span>{{ parts[1] }}<span class="dot">.</span></span></span></h1>
+      <h1 class="hero-name"><span class="line"><span>{{ site.name }}<span class="dot">.</span></span></span></h1>
+      {% if home.practice %}<ul class="areas areas-sub">{% for a in home.practice %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}
     </div>
-    <div class="rows">
-      <div class="row">
-        <p class="row-label">Practice</p>
-        <ul class="areas">{% for a in home.practice %}<li>{{ a }}</li>{% endfor %}</ul>
-      </div>
-      <div class="row">
-        <p class="row-label">About</p>
-        <div class="row-body">
+    <div class="home-grid{% if not featured %} no-featured{% endif %}">
+      <div class="home-side">
+        <section class="home-block" aria-labelledby="h-about">
+          <h2 class="home-label" id="h-about">About</h2>
           {% if home.lead %}<p class="lead">{{ home.lead }}</p>{% endif %}
-          {{ home.about | md }}
-        </div>
-      </div>
-      <div class="row">
-        <p class="row-label">Contact</p>
-        <div class="row-body contact">
+          <div class="home-about">{{ home.about | md }}</div>
+        </section>
+        <section class="home-block contact" aria-labelledby="h-contact">
+          <h2 class="home-label" id="h-contact">Contact</h2>
           <p class="mail"><a href="mailto:{{ site.email }}">{{ site.email | replace('@', '<wbr>@') | safe }}</a><button type="button" class="copy-email" data-email="{{ site.email }}">Copy</button></p>
-          <div class="contact-links">
           <ul class="profiles">
 {% for p in site.profiles %}            <li><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.label }}<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
 {% endfor %}          </ul>
-          </div>
-        </div>
+        </section>
       </div>
+      {% if featured %}
+      <section class="home-work" aria-labelledby="h-work">
+        <div class="home-work-head">
+          <h2 class="home-label" id="h-work">Design projects</h2>
+          <a class="more-link" href="{{ base }}/design.html">View more projects<span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="feature-collage n{{ featured | length }}">
+{% for p in featured %}          <li><a href="{{ base }}/{{ p.url }}">{% if p.card_image %}{{ img(p.card_image, '', pos=p.card_position, zoom=p.card_zoom) }}{% endif %}<span class="feature-title">{{ p.title }}</span></a></li>
+{% endfor %}        </ul>
+      </section>
+      {% endif %}
     </div>
   </section>
 </main>
